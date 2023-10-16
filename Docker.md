@@ -50,8 +50,7 @@ Ce guide fournit des recommandations pour mettre en production la configuration 
 
 - **Variables d'environnement** : Évitez de stocker le mot de passe de la base de données directement dans le `docker-compose.yml`. Utilisez un fichier `.env` pour stocker les secrets et faites-y référence dans le fichier compose.
 
-- **Volumes pour la persistance** : Les volumes pour la persistance de la base de données PostgreSQL ont été correctement configurés, prévenant ainsi toute perte de données.
-
+- **Volumes pour la persistance** : Vous avez correctement configuré les volumes pour la persistance de la base de données PostgreSQL, ce qui est crucial pour éviter la perte de données.
 
 ## Recommandations de Sécurité
 
